@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="glossGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo redondeado moderno -->
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bgGrad)"/>
+
+  <!-- Brillo superior sutil -->
+  <path d="M 132 24 L 380 24 Q 488 24 488 132 L 488 210 Q 256 260 24 210 L 24 132 Q 24 24 132 24 Z" fill="url(#glossGrad)"/>
+
+  <!-- Borde interior suave -->
+  <rect x="34" y="34" width="444" height="444" rx="98" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="5"/>
+
+  <!-- Letra M -->
+  <path fill="#FFFFFF" d="M 88 336 L 88 140 L 130 140 L 174 232 L 218 140 L 260 140 L 260 336 L 220 336 L 220 210 L 188 276 L 160 276 L 128 210 L 128 336 Z"/>
+
+  <!-- Letra D -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M 290 140 L 342 140 A 82 98 0 0 1 342 336 L 290 336 Z M 330 178 L 342 178 A 42 60 0 0 1 342 298 L 330 298 Z"/>
+
+  <!-- Acento inferior estilo Markdown -->
+  <rect x="108" y="392" width="102" height="10" rx="5" fill="#E0E7FF" fill-opacity="0.55"/>
+  <path d="M 234 385 L 256 409 L 278 385" fill="none" stroke="#67E8F9" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302" y="392" width="102" height="10" rx="5" fill="#E0E7FF" fill-opacity="0.55"/>
+</svg>
